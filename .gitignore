@@ -1,0 +1,15 @@
+# Logging
+scraper.log
+
+# Scraper State
+scraper_state.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.env
+.pytest_cache/

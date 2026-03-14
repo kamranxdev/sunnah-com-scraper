@@ -1,0 +1,13 @@
+{
+  "name": "Muwatta Malikموطأ مالك",
+  "slug": "malik",
+  "url": "https://sunnah.com/malik",
+  "description": "موطأ مالكMuwatta Malik",
+  "about": "",
+  "supported_languages": [
+    "english",
+    "arabic"
+  ],
+  "book_count": 61,
+  "last_updated": "2026-03-15T01:45:17.134807"
+}

@@ -1,0 +1,56 @@
+{
+  "collection": "riyadussalihin",
+  "book": {
+    "number": "9",
+    "title": {
+      "english": "The Book of I'tikaf",
+      "arabic": "كتاب الاعتكاف"
+    },
+    "url": "https://sunnah.com/riyadussalihin/9"
+  },
+  "metadata": {
+    "timestamp": "2026-03-15T01:49:08.018959",
+    "languages": [
+      "english",
+      "arabic"
+    ]
+  },
+  "hadiths": [
+    {
+      "hadith_id": "h1712580",
+      "translations": {
+        "english": "The Messenger of Allah (пЈЇ) used to observe I`tikaf in the last ten days of Ramadan.[Al-Bukhari and Muslim].",
+        "arabic": "ЎєўЖ ЎІЎ®ўЖ ЎєўЕЎ± Ў±ЎґўК ЎІўДўДўЗ ЎєўЖўЗўЕЎІЎМ ўВЎІўДвАП:вАП ўГЎІўЖ Ў±Ў≥ўИўД ЎІўДўДўЗ ЎµўДўЙ ЎІўДўДўЗ ЎєўДўКўЗ ўИЎ≥ўДўЕ ўКЎєЎ™ўГўБ ЎІўДЎєЎіЎ± ЎІўДЎ£ўИЎІЎЃЎ± ўЕўЖ Ў±ўЕЎґЎІўЖвАП.вАП вАП(вАПвАП(вАПўЕЎ™ўБўВ ЎєўДўКўЗвАП)вАПвАП)вАП"
+      },
+      "grading": [],
+      "references": {
+        "Reference": ":Riyad as-Salihin 1268",
+        "In-book reference": ": Book 9, Hadith 1"
+      }
+    },
+    {
+      "hadith_id": "h1712590",
+      "translations": {
+        "english": "The Prophet (пЈЇ) used to engage himself in I'tikaf (seclusion for prayers) in the mosque during the last ten nights of Ramadan till he passed away; thereafter, his wives followed this practice after him.[Al- Bukhari and Muslim].",
+        "arabic": "ўИЎєўЖ ЎєЎІЎ¶ЎіЎ© Ў±ЎґўК ЎІўДўДўЗ ЎєўЖўЗЎІ Ў£ўЖ ЎІўДўЖЎ®ўК ЎµўДўЙ ЎІўДўДўЗ ЎєўДўКўЗ ўИЎ≥ўДўЕ ўГЎІўЖ ўКЎєЎ™ўГўБ ЎІўДЎєЎіЎ± ЎІўДЎ£ўИЎІЎЃЎ± ўЕўЖ Ў±ўЕЎґЎІўЖЎМ Ў≠Ў™ўЙ Ў™ўИўБЎІўЗ ЎІўДўДўЗЎМ Ў™ЎєЎІўДўЙ ЎЂўЕ ЎІЎєЎ™ўГўБ Ў£Ў≤ўИЎІЎђўЗ ўЕўЖ Ў®ЎєЎѓўЗвАП.вАП вАП(вАПвАП(вАПўЕЎ™ўБўВ ЎєўДўКўЗвАП)вАПвАП)вАП"
+      },
+      "grading": [],
+      "references": {
+        "Reference": ":Riyad as-Salihin 1269",
+        "In-book reference": ": Book 9, Hadith 2"
+      }
+    },
+    {
+      "hadith_id": "h1712600",
+      "translations": {
+        "english": "The Prophet (пЈЇ) used to observe I'tikaf every year (during Ramadan) for ten days; in the year in which he passed away, he observed I'tikaf for twenty days.[Al-Bukhari].",
+        "arabic": "ўИЎєўЖ Ў£Ў®ўК ўЗЎ±ўКЎ±Ў© Ў±ЎґўК ЎІўДўДўЗ ЎєўЖўЗ ўВЎІўДвАП:вАП ўГЎІўЖ ЎІўДўЖЎ®ўК ЎµўДўЙ ЎІўДўДўЗ ЎєўДўКўЗ ўИЎ≥ўДўЕ ўКЎєЎ™ўГўБ ўБўК ўГўД Ў±ўЕЎґЎІўЖ ЎєЎіЎ±Ў© Ў£ўКЎІўЕЎМ ўБўДўЕЎІ ўГЎІўЖ ЎІўДЎєЎІўЕ ЎІўДЎ∞ўК ўВЎ®Ўґ ўБўКўЗ ЎІЎєЎ™ўГўБ ЎєЎіЎ±ўКўЖ ўКўИўЕўЛЎІ вАП(вАПвАП(вАПЎ±ўИЎІўЗ ЎІўДЎ®ЎЃЎІЎ±ўКвАП)вАПвАП)вАПвАП.вАП"
+      },
+      "grading": [],
+      "references": {
+        "Reference": ":Riyad as-Salihin 1270",
+        "In-book reference": ": Book 9, Hadith 3"
+      }
+    }
+  ]
+}

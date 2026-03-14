@@ -1,0 +1,19 @@
+{
+  "collection": "hisn",
+  "book": {
+    "number": "introduction",
+    "title": {
+      "english": "(more)",
+      "arabic": ""
+    },
+    "url": "https://sunnah.com/hisn/introduction"
+  },
+  "metadata": {
+    "timestamp": "2026-03-15T01:54:57.747022",
+    "languages": [
+      "english",
+      "arabic"
+    ]
+  },
+  "hadiths": []
+}
